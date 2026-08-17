@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="তিস্তার বরপুত্র (The Son of Teesta) - A Social Drama Film Pitch">
+    <title>তিস্তার বরপুত্র | The Son of Teesta</title>
+    
+    <!-- Google Fonts for Professional Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS Variables for Cinematic Theme */
+        :root {
+            --primary-bg: #0a0f12; /* Deep Dark */
+            --teal-accent: #116466; /* Teesta River Teal */
+            --gold-accent: #d1a84f; /* Morning Sun Gold */
+            --text-light: #e0e0e0;
+            --text-dark: #1a1a1a;
+        }
+
+        /* General Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--primary-bg);
+            color: var(--text-light);
+            font-family: 'Tiro Bangla', serif;
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--gold-accent);
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--teal-accent);
+        }
+
+        /* Navigation Bar */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 15, 18, 0.95);
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            box-sizing: border-box;
+            border-bottom: 1px solid rgba(209, 168, 79, 0.2);
+        }
+
+        nav .logo {
+            font-size: 1.5rem;
+            color: var(--gold-accent);
+            font-weight: bold;
+            font-family: 'Tiro Bangla', serif;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li a {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(10, 15, 18, 0.8), rgba(10, 15, 18, 0.9)), 
+                        url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat; /* Placeholder River Image */
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            color: var(--gold-accent);
+            margin-bottom: 10px;
+            font-family: 'Tiro Bangla', serif;
+        }
+
+        .hero h3 {
+            font-size: 1.2rem;
+            color: #fff;
+            font-weight: 300;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        .hero p.logline {
+            font-size: 1.2rem;
+            max-width: 800px;
+            color: #ccc;
+            font-style: italic;
+        }
+
+        /* Sections General */
+        .section {
+            padding: 100px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--gold-accent);
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 80px;
+            height: 3px;
+            background: var(--teal-accent);
+            display: block;
+            margin: 15px auto 0;
+        }
+
+        /* Grid Layouts */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Cards */
+        .card {
+            background: #151e22;
+            padding: 30px;
+            border-radius: 8px;
+            border-top: 4px solid var(--teal-accent);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--gold-accent);
+        }
+
+        .card h3 {
+            color: var(--gold-accent);
+            margin-top: 0;
+        }
+
+        /* Executive Summary & Research */
+        .research-box {
+            background: rgba(17, 100, 102, 0.1);
+            border-left: 5px solid var(--teal-accent);
+            padding: 20px 30px;
+            margin-bottom: 30px;
+        }
+
+        /* Footer */
+        footer {
+            background: #050809;
+            padding: 40px 10%;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav { flex-direction: column; padding: 15px; }
+            nav ul { margin-top: 15px; flex-wrap: wrap; justify-content: center; }
+            .hero h1 { font-size: 2.5rem; }
+            .grid-2 { grid-template-columns: 1fr; }
+            .section { padding: 60px 5%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">তিস্তার বরপুত্র</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#synopsis">Synopsis</a></li>
+            <li><a href="#context">Research Context</a></li>
+            <li><a href="#characters">Characters</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>তিস্তার বরপুত্র</h1>
+        <h3>THE SON OF TEESTA</h3>
+        <p class="logline">"উত্তরাধিকারের প্রথা ভেঙে ৩১ বছর বয়সী শিক্ষিকা সুমাইয়া ২৫ বছরের এক বেকার কবিকে ঘরজামাই করে আনে। এটি কেবল বিয়ে নয়; বরং পৈতৃক সম্পত্তি রক্ষা, বৃদ্ধ বাবা-মায়ের দায়িত্ব নেওয়া এবং পিতৃতন্ত্রের মূলে আঘাত করে কন্যাকে বংশের ধারক হিসেবে প্রতিষ্ঠিত করার এক অসম লড়াই।"</p>
+    </section>
+
+    <!-- Synopsis Section -->
+    <section id="synopsis" class="section">
+        <h2 class="section-title">গল্পের সারাংশ (Synopsis)</h2>
+        <div class="grid-3">
+            <div class="card">
+                <h3>অঙ্ক-১: শৃঙ্খল ও স্বপ্ন</h3>
+                <p>তিস্তা নদীর পাড়ে এক আদর্শবাদী স্কুল শিক্ষকের পরিবার। বড় মেয়ে সুমাইয়া (৩১) উচ্চশিক্ষিত কিন্তু সরকারি চাকরির বয়স প্রায় শেষ। ছোট মেয়ে সুইটি (২২) সমাজের চোখে ‘আদর্শ পাত্রী’। বাবার অবর্তমানে লাইব্রেরি এবং ভিটেমাটি দখল করতে ওত পেতে আছে লোভী আত্মীয়রা। অন্যদিকে, গ্রামেরই এক তরুণ কবি (২৫) নিজের পরিবারে ‘বেকার’ হওয়ায় আপদ হিসেবে গণ্য।</p>
+            </div>
+            <div class="card">
+                <h3>অঙ্ক-২: সংঘাত ও সিদ্ধান্ত</h3>
+                <p>সুমাইয়া সরকারি চাকরি পায়, কিন্তু বিয়ের বাজারে বয়স বাধা হয়ে দাঁড়ায়। প্রতিষ্ঠিত পাত্ররা চায় কম বয়সী ও নিয়ন্ত্রণযোগ্য মেয়ে। অন্যদিকে, কবির পরিবার তার পৈতৃক সম্পত্তি আত্মসাৎ করতে তাকে বাড়ি থেকে তাড়ানোর ফন্দি আঁটে। এই সংকটময় মুহূর্তে সুমাইয়া এক বৈপ্লবিক সিদ্ধান্ত নেয়—সে কবিকে বিয়ের প্রস্তাব দেয়। এটি প্রেমের চেয়েও বড় এক 'সামাজিক চুক্তি'।</p>
+            </div>
+            <div class="card">
+                <h3>অঙ্ক-৩: মুক্তি ও মোহনা</h3>
+                <p>একই দিনে দুই বোনের বিয়ে হয়। সুইটি প্রথা মেনে স্বামীর বাড়ি চলে যায়, আর কবি বর সেজে সুমাইয়াদের বাড়িতে প্রবেশ করে। সুমাইয়া কেবল নিজের অধিকার প্রতিষ্ঠা করেনি, সে একজন শিল্পীকেও নতুন জীবন দিয়েছে। ভোরের আলোয় তিস্তার পাড়ে সুমাইয়া আর কবির কবিতা পড়ার দৃশ্য প্রমাণ করে—নদীর মতোই জীবন তার নিজের পথ খুঁজে নেয়।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Context Section -->
+    <section id="context" class="section" style="background-color: #0d1316;">
+        <h2 class="section-title">গবেষণা ও সামাজিক প্রেক্ষাপট</h2>
+        
+        <div class="research-box">
+            <h3>জনমিতিক রূপান্তর (Demographic Transition)</h3>
+            <p>২০১০ থেকে ২০২৪ সালের মধ্যে নারী শিক্ষার হার এবং অর্থনৈতিক স্বনির্ভরতা বাড়ার ফলে উচ্চশিক্ষিত নারীদের বিয়ের গড় বয়স উল্লেখযোগ্যভাবে বৃদ্ধি পেয়েছে। সুমাইয়া সেই আধুনিক নারী প্রজন্মের প্রতিনিধি যারা ক্যারিয়ার ও আত্মসম্মানকে গুরুত্ব দেয়।</p>
+        </div>
+
+        <div class="research-box">
+            <h3>হাইপারগ্যামি ট্র্যাপ (Hypergamy Trap)</h3>
+            <p>সফল নারীরা প্রায়ই তাদের সমমনা জীবনসঙ্গী খুঁজে পান না, কারণ প্রতিষ্ঠিত পুরুষরা এখনো নিয়ন্ত্রণে রাখার সুবিধার্থে কম বয়সী ও কম শিক্ষিত স্ত্রী পছন্দ করেন। সুমাইয়া বয়সে ছোট একজন বেকার কবিকে বিয়ে করে এই সিস্টেমকে ভেঙেছে।</p>
+        </div>
+
+        <div class="research-box">
+            <h3>উত্তরাধিকার ও পিতৃতন্ত্রের বিনির্মাণ</h3>
+            <p>পুরুষতান্ত্রিক সমাজ ব্যবস্থায় পুত্রসন্তান না থাকলে সম্পত্তি ও বংশ রক্ষার যে আতঙ্ক বিরাজ করে, সুমাইয়া তা সমাধান করে। সে প্রমাণ করে যে রক্ত বা লিঙ্গ নয়, দায়িত্বশীলতাই হলো বংশের প্রকৃত ধারাবাহিকতা।</p>
+        </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section id="characters" class="section">
+        <h2 class="section-title">প্রধান চরিত্র (Main Characters)</h2>
+        <div class="grid-2">
+            <div class="card">
+                <h3 style="color: var(--teal-accent);">সুমাইয়া (৩১) - The Protector</h3>
+                <p>বাংলাদেশের নতুন প্রজন্মের স্বনির্ভর নারী। সে কেবল নিজের জীবিকা নয়, বাবার বৌদ্ধিক উত্তরাধিকার রক্ষার দায়িত্ব নেয়। প্রথাগত 'বউ' হওয়ার চেয়ে 'পরিবারের স্তম্ভ' হওয়াকে সে বেছে নেয়।</p>
+            </div>
+            <div class="card">
+                <h3 style="color: var(--teal-accent);">কবি (২৫) - The Liberated Artist</h3>
+                <p>তথাকথিত বিয়ের বাজারে সে 'বাতিল' ও বেকার। কিন্তু তার বেকারত্ব আসলে তার সৃজনশীলতার মূল্য। সে প্রমাণ করে একজন পুরুষ ঘরের কাজের বা বৌদ্ধিক দায়িত্বের মাধ্যমেও সংসারে অবদান রাখতে পারে।</p>
+            </div>
+            <div class="card">
+                <h3 style="color: var(--teal-accent);">মাস্টার মশাই - The Visionary</h3>
+                <p>সুমাইয়ার বাবা, এক আদর্শবাদী শিক্ষক। তিনি একজন আধুনিক পিতা যিনি সমাজের চোখরাঙানি উপেক্ষা করে মেয়ের সিদ্ধান্তকে সম্মান করেন এবং জামাইয়ের মাঝে নিজের অপূর্ণ স্বপ্ন দেখতে পান।</p>
+            </div>
+            <div class="card">
+                <h3 style="color: var(--teal-accent);">সুইটি (২২) - The Conventional</h3>
+                <p>সুমাইয়ার ছোট বোন। সে সমাজের চোখে আদর্শ পাত্রী—সুন্দরী এবং প্রথাগত অনুগামী। তার এবং সুমাইয়ার বৈপরীত্য গল্পের মূল দ্বন্দ্বকে আরও স্পষ্ট করে তোলে।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2 style="color: var(--gold-accent); font-family: 'Tiro Bangla', serif;">তিস্তার বরপুত্র</h2>
+        <p>A Film Project Proposal | Social Drama & Poetic Realism</p>
+        <p style="margin-top: 20px; font-size: 0.9rem; color: #777;">
+            Looking for Production Partners, Grants, and International Film Festival Collaborations.<br>
+            &copy; 2026 All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
